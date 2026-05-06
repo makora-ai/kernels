@@ -1,0 +1,110 @@
+{
+    "name": "atan_mean_high_channel",
+    "category": "eltwise_reduction",
+    "args": null,
+    "input_range": null,
+    "validated": true,
+    "device_speedup": 1.1012838698022196,
+    "total_speedup": 0.8014382030474727,
+    "device_speedup_gmean": 1.1012838698022196,
+    "device_speedups_by_shape": [
+        {
+            "case_idx": 0,
+            "shape": [
+                [
+                    1,
+                    256,
+                    64,
+                    64
+                ]
+            ],
+            "device_speedup": 1.0691374268178582
+        },
+        {
+            "case_idx": 1,
+            "shape": [
+                [
+                    256,
+                    1,
+                    64,
+                    64
+                ]
+            ],
+            "device_speedup": 1.1131094761507396
+        },
+        {
+            "case_idx": 2,
+            "shape": [
+                [
+                    1,
+                    128,
+                    128,
+                    128
+                ]
+            ],
+            "device_speedup": 1.091200427543779
+        },
+        {
+            "case_idx": 3,
+            "shape": [
+                [
+                    128,
+                    1,
+                    128,
+                    128
+                ]
+            ],
+            "device_speedup": 1.1327163587694578
+        }
+    ],
+    "total_speedups_by_shape": [
+        {
+            "case_idx": 0,
+            "shape": [
+                [
+                    1,
+                    256,
+                    64,
+                    64
+                ]
+            ],
+            "total_speedup": 0.7883545863850792
+        },
+        {
+            "case_idx": 1,
+            "shape": [
+                [
+                    256,
+                    1,
+                    64,
+                    64
+                ]
+            ],
+            "total_speedup": 0.7861173936469172
+        },
+        {
+            "case_idx": 2,
+            "shape": [
+                [
+                    1,
+                    128,
+                    128,
+                    128
+                ]
+            ],
+            "total_speedup": 0.8278553912371643
+        },
+        {
+            "case_idx": 3,
+            "shape": [
+                [
+                    128,
+                    1,
+                    128,
+                    128
+                ]
+            ],
+            "total_speedup": 0.8041122473049439
+        }
+    ]
+}
