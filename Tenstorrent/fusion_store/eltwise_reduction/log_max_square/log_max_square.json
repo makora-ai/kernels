@@ -1,0 +1,113 @@
+{
+    "name": "log_max_square",
+    "category": "eltwise_reduction",
+    "args": null,
+    "input_range": [
+        0.1,
+        10.0
+    ],
+    "validated": true,
+    "device_speedup": 0.7857201682782153,
+    "total_speedup": 0.745987069937616,
+    "device_speedup_gmean": 0.7857201682782153,
+    "device_speedups_by_shape": [
+        {
+            "case_idx": 0,
+            "shape": [
+                [
+                    1,
+                    1,
+                    2048,
+                    2048
+                ]
+            ],
+            "device_speedup": 0.8259131529732188
+        },
+        {
+            "case_idx": 1,
+            "shape": [
+                [
+                    1,
+                    1,
+                    1024,
+                    1024
+                ]
+            ],
+            "device_speedup": 0.8664051687856855
+        },
+        {
+            "case_idx": 2,
+            "shape": [
+                [
+                    1,
+                    1,
+                    512,
+                    512
+                ]
+            ],
+            "device_speedup": 0.7065673306253797
+        },
+        {
+            "case_idx": 3,
+            "shape": [
+                [
+                    1,
+                    1,
+                    256,
+                    256
+                ]
+            ],
+            "device_speedup": 0.753811283162082
+        }
+    ],
+    "total_speedups_by_shape": [
+        {
+            "case_idx": 0,
+            "shape": [
+                [
+                    1,
+                    1,
+                    2048,
+                    2048
+                ]
+            ],
+            "total_speedup": 0.744460482061261
+        },
+        {
+            "case_idx": 1,
+            "shape": [
+                [
+                    1,
+                    1,
+                    1024,
+                    1024
+                ]
+            ],
+            "total_speedup": 0.7128040807445263
+        },
+        {
+            "case_idx": 2,
+            "shape": [
+                [
+                    1,
+                    1,
+                    512,
+                    512
+                ]
+            ],
+            "total_speedup": 0.7430556539143337
+        },
+        {
+            "case_idx": 3,
+            "shape": [
+                [
+                    1,
+                    1,
+                    256,
+                    256
+                ]
+            ],
+            "total_speedup": 0.7854020497158412
+        }
+    ]
+}
